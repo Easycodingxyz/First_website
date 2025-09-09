@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <div class="container c1">
+        <div class="login-box">
+            <h1>Login</h1>
+            <input type="email" name="" id="1122" placeholder="Enter your Email">
+            <input type="password" name="" id="1133" placeholder="Password">
+            <a href="index.html"><button onclick="login()">Submit</button></a>
+            <div class="error" id="error"></div>
+
+        </div>
+        <script>
+
+            function login() {
+                const user = document.getElementById('#1122').value;
+                const pass = document.getElementById('#1133').value;
+
+                if (user === parth && pass === 1234) {
+                    window.location.href = "main.html";
+                }
+                else {
+        document.getElementById("error").innerText = "Invalid credentials!";
+      }
+
+
+            }
+
+
+
+        </script>
+
+
+
+    </div>
+
+
+
+</body>
+
+</html>
